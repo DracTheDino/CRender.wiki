@@ -10,20 +10,29 @@ Known bugs are listed here and low priority due to either being:
 ### Scaled loading bug
 
 **Description:** When loading a scene, there is a small chance the scene will load at half it's height.
+
 **State:** 1/2/3
+
 **Cause:** Unknown.
+
 **Fix:** Go into the instances tab, and change the vertical scale to 2 from 1.
 
 ### Restart finished render
 
 **Description:** If you attempt to start a render that's finished, the application will freeze.
+
 **State:** 2/3
+
 **Cause:** Multi threading, locks and conditional variables are not setup properly to handle this situation.
+
 **Fix:** None
 
 ### Texture-less Models don't appear in GPU draft mode
 
 **Description:**  Models without textures will not appear in draft mode.
+
 **State:** 4
+
 **Cause:** The shader simply was not written with this in mind.
+
 **Fix:** None - wait for hotfix.
